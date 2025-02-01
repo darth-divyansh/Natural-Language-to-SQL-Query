@@ -1,0 +1,5 @@
+mysql-connector-python
+pandas
+requests
+tabulate
+InquirerPy>=0.3.4
