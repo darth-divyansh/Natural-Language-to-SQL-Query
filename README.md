@@ -223,6 +223,3 @@ nlsql run top_customers
 nlsql query "List all products with low stock" --format csv --export low_stock.csv
 ```
 
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
